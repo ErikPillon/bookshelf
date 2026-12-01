@@ -9896,7 +9896,11 @@
       "coverUrl": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1564836581l/50161377._SX318_SY475_.jpg",
       "shelf": "read",
       "readCount": 1,
-      "progress": null,
+      "progress": {
+        "page": 88,
+        "of": 394,
+        "at": null
+      },
       "removedAt": null
     },
     {
