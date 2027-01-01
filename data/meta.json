@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-31T13:04:49.391Z",
+  "syncedAt": "2027-01-01T13:38:19.772Z",
   "profileUrl": "https://www.goodreads.com/user/show/91605767-erik-pillon",
   "counts": {
     "read": 230,
@@ -9,9 +9,9 @@
     "total": 670
   },
   "challenge": {
-    "year": 2026,
-    "goal": 52,
-    "completed": 21
+    "year": 2027,
+    "goal": null,
+    "completed": 0
   },
   "sources": {
     "rss": false,
